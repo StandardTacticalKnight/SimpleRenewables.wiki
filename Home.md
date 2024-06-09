@@ -26,4 +26,4 @@ A lightweight mod to make nearly all items and resources in BTA renewable in som
 ## Renewables Checklist (as of 7.1pre1)
    | Items               | Blocks                  |
    |---------------------|-------------------------|
-   | ![img.png](img.png) | ![img_1.png](img_1.png) |
+   | ![[img.png](https://github.com/StandardTacticalKnight/SimpleRenewables/blob/main/img.png)](img.png) | ![[img_1.png](https://github.com/StandardTacticalKnight/SimpleRenewables/blob/main/img_1.png)](img_1.png) |
