@@ -16,14 +16,14 @@ A lightweight mod to make nearly all items and resources in BTA renewable in som
 - Smelt down all that extra scrap chainmail from your mob farm into useful iron.
 
 ## Requirements
-- [BTA Babric instance](https://github.com/Turnip-Labs/babric-instance-repo/releases/)
+- [BTA Babric instance](https://github.com/Turnip-Labs/babric-instance-repo/releases/) corresponding to the latest SimpleRenewables release
 
 ## Setup instructions
    
 1. See [BTA! wiki page about modding](https://bta.miraheze.org/wiki/Modding)
 2. Drag and drop the newest `simplerenewables-x.x.x.jar` into your instance's mod folder
 
-## Renewables Checklist (as of 7.1pre1)
+## Renewables Checklist (as of BTA 7.1)
    | Items               | Blocks                  |
    |---------------------|-------------------------|
    | ![](https://github.com/StandardTacticalKnight/SimpleRenewables/blob/main/img.png) | ![](https://github.com/StandardTacticalKnight/SimpleRenewables/blob/main/img_1.png) |
