@@ -24,20 +24,24 @@ A lightweight mod to make nearly all items and resources in BTA renewable in som
 ## Renewables Checklist (as of 7.1pre1)
    | Items               | Blocks                  |
    |---------------------|-------------------------|
-   | ![img.png](img.png) | ![img_1.png](img_1.png) |
+   | ![img](https://github.com/user-attachments/assets/7754bd4c-a893-4aa3-bb49-876644315664) | ![img_1](https://github.com/user-attachments/assets/eaf97a79-b555-4f16-8dc9-287c5d6b34d1) |
    
 
 ## Added recipes
 ### Crafting
-![img_2.png](img_2.png)![img_3.png](img_3.png)![img_4.png](img_4.png)
-![img_5.png](img_5.png)![img_6.png](img_6.png)
+![img_2](https://github.com/user-attachments/assets/088e8873-94e6-44c9-9195-7d753ec7840b)![img_3](https://github.com/user-attachments/assets/db7db3db-08ae-4355-843e-7b574406ce6e)![img_4](https://github.com/user-attachments/assets/9644efdc-3d59-434a-b90c-8396fe7ce92f)
+![img_5](https://github.com/user-attachments/assets/6f7a9ab1-9c86-4416-ba0b-0e2bd9e06a1f)![img_6](https://github.com/user-attachments/assets/b43c3734-90cf-462d-a786-2b660d6d9213)
+
+
 ### Smelting
-![img_7.png](img_7.png)
+![img_7](https://github.com/user-attachments/assets/7429eb5c-e1e1-465f-9826-af63212bbab6)
 ### Blasting
-![img_8.png](img_8.png)
+![img_8](https://github.com/user-attachments/assets/09611772-0f4b-4dd5-afe3-30a5a2430b86)
 ### Trommeling
-![img_9.png](img_9.png)![img_10.png](img_10.png)
-![img_11.png](img_11.png)![img_12.png](img_12.png)
+![img_9](https://github.com/user-attachments/assets/fa3a6a9f-47ff-467d-ade3-4dafcfd56966)
+![img_10](https://github.com/user-attachments/assets/bbd9afd7-cc50-4219-bbad-2a8509ae3d45)![img_11](https://github.com/user-attachments/assets/2e4f8ab2-bf9e-419a-b3c6-0295ab6489c5)
+![img_12](https://github.com/user-attachments/assets/adb95098-7e41-44bc-93f6-805665de5ef4)
+
 
 ## Skyblock Tips
 
