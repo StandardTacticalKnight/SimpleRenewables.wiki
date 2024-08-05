@@ -1,5 +1,3 @@
-Welcome to the SimpleRenewables wiki!
-
 # Simple Renewables (Ex Nihilo for BTA)
 
 A lightweight mod to make nearly all items and resources in BTA renewable in some way, intended for skyblock or limited resource type worlds. Most of the documentation needed to use this mod can be found in game on your guidebook! Try it out on the mod's newly added Skyblock world type to take full advantage of the changes! 
@@ -16,17 +14,30 @@ A lightweight mod to make nearly all items and resources in BTA renewable in som
 - Smelt down all that extra scrap chainmail from your mob farm into useful iron.
 
 ## Requirements
-- [BTA Babric instance](https://github.com/Turnip-Labs/babric-instance-repo/releases/) corresponding to the latest SimpleRenewables release
+- [BTA Babric instance](https://github.com/Turnip-Labs/babric-instance-repo/releases/)
 
 ## Setup instructions
    
 1. See [BTA! wiki page about modding](https://bta.miraheze.org/wiki/Modding)
 2. Drag and drop the newest `simplerenewables-x.x.x.jar` into your instance's mod folder
 
-## Renewables Checklist (as of BTA 7.1)
+## Renewables Checklist (as of 7.1pre1)
    | Items               | Blocks                  |
    |---------------------|-------------------------|
-   | ![](https://github.com/StandardTacticalKnight/SimpleRenewables/blob/main/img.png) | ![](https://github.com/StandardTacticalKnight/SimpleRenewables/blob/main/img_1.png) |
+   | ![img.png](img.png) | ![img_1.png](img_1.png) |
+   
+
+## Added recipes
+### Crafting
+![img_2.png](img_2.png)![img_3.png](img_3.png)![img_4.png](img_4.png)
+![img_5.png](img_5.png)![img_6.png](img_6.png)
+### Smelting
+![img_7.png](img_7.png)
+### Blasting
+![img_8.png](img_8.png)
+### Trommeling
+![img_9.png](img_9.png)![img_10.png](img_10.png)
+![img_11.png](img_11.png)![img_12.png](img_12.png)
 
 ## Skyblock Tips
 
@@ -43,3 +54,7 @@ A lightweight mod to make nearly all items and resources in BTA renewable in som
 --Wikipedia
 
 Once you've crafted yourself a nice dense lump of carbon from all that excess charcoal you've accumulated, you somehow have to **_crush_** it under mindboggling pressures in an attempt to make those precious shiny rocks. You may soon find out though, that obsidian is just not quite strong enough to do the trick... if only there were something even more indestructible than obsidian...
+
+## Future Plans
+- Skyblock related advancements
+- Void Nether?
