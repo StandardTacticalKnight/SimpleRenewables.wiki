@@ -21,7 +21,7 @@ A lightweight mod to make nearly all items and resources in BTA renewable in som
 1. See [BTA! wiki page about modding](https://bta.miraheze.org/wiki/Modding)
 2. Drag and drop the newest `simplerenewables-x.x.x.jar` into your instance's mod folder
 
-## Renewables Checklist (as of 7.1pre1)
+## Renewables Checklist (as of 7.2)
    | Items               | Blocks                  |
    |---------------------|-------------------------|
    | ![img](https://github.com/user-attachments/assets/7754bd4c-a893-4aa3-bb49-876644315664) | ![img_1](https://github.com/user-attachments/assets/eaf97a79-b555-4f16-8dc9-287c5d6b34d1) |
